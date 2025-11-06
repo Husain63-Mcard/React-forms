@@ -1,0 +1,17 @@
+#root {
+  width: 50%;
+  margin: 0 auto;
+  padding: 2rem;
+  /* justify-content: center; */
+  /* padding-left: 500px; */
+  background-color: blue;
+  color: wheat;
+}
+body {
+  padding: 20px;
+  margin-bottom: 10px;
+}
+button {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
