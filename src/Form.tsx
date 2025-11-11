@@ -15,6 +15,7 @@ const schema = z.object({
   category: z.enum(categories),
 });
 type FormData = z.infer<typeof schema>;
+// formData is type of our form data
 
 const Form = ({ onSubmit }: Props) => {
   const {
@@ -30,6 +31,7 @@ const Form = ({ onSubmit }: Props) => {
       onSubmit={handleSubmit((data) => {
         onSubmit(data);
         reset();
+        //  onSubmit(data) is going to submit our data to the table and  reset(); is going to reset our form in order to allow us put another data
       })}
     >
       <label htmlFor="discription" className="form-label">
@@ -37,7 +39,7 @@ const Form = ({ onSubmit }: Props) => {
       </label>
       <input
         {...register("description")}
-        id="discription"
+        id="description"
         type="text"
         className="form-control"
       />
@@ -70,7 +72,7 @@ const Form = ({ onSubmit }: Props) => {
         <p className="text-danger">{errors.category.message}</p>
       )}
 
-      <button className="btn btn-primary">Submit</button>
+      <button className="btn btn-primary">Add To List</button>
     </form>
   );
 };
